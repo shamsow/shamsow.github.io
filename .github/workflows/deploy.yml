@@ -25,7 +25,7 @@ jobs:
       - name: Build
         run: bun run build
         env:
-          NEXT_PUBLIC_BASE_PATH: '/portfolio-v2'
+          NEXT_PUBLIC_BASE_PATH: ''
 
       - name: Deploy
         uses: JamesIves/github-pages-deploy-action@v4

@@ -26,6 +26,8 @@ async function fetchData(slug) {
   }
 }
 
+export const dynamic = 'force-static'
+
 export default async function WritingSlug(props) {
   const params = await props.params
   const { slug } = params
@@ -44,7 +46,7 @@ export default async function WritingSlug(props) {
       '@type': 'Person',
       name: 'Sadat Chowdhury'
     },
-    url: `https://onur.dev/writing/${slug}`
+    url: `https://shamsow.github.io/writing/${slug}`
   }
 
   return (
@@ -83,7 +85,7 @@ export async function generateMetadata(props) {
 
   const title = writing.frontmatter.title
   const description = writing.frontmatter.excerpt
-  const siteUrl = `/writing/${slug}`
+  const siteUrl = `https://shamsow.github.io/writing/${slug}`
   const publishedTime = new Date(writing.frontmatter.date).toISOString()
 
   return {
