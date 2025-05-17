@@ -11,7 +11,7 @@ const withMDX = createMDX({
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
-  basePath: process.env.NODE_ENV === 'production' ? '/' : '',
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH || '',
   logging: {
     fetches: {
       fullUrl: process.env.NODE_ENV === 'development'
