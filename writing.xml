@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Writings RSS feed by Sadat Chowdhury</title>
+        <link>http://localhost:3000/writing</link>
+        <description>Stay up to date with my latest writings</description>
+        <lastBuildDate>Sun, 18 May 2025 05:29:42 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>en</language>
+        <copyright>All rights reserved 2025, Sadat Chowdhury</copyright>
+        <item>
+            <title><![CDATA[Welcome to My Website]]></title>
+            <link>http://localhost:3000/writing/welcome</link>
+            <guid>welcome</guid>
+            <pubDate>Wed, 20 Mar 2024 00:00:00 GMT</pubDate>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Host: https://shamsow.github.io
