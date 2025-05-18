@@ -3,11 +3,11 @@ import { Suspense } from 'react'
 import { ScreenLoadingSpinner } from '@/components/screen-loading-spinner'
 import { SideMenu } from '@/components/side-menu'
 import { WritingListLayout } from '@/components/writing/writing-list-layout'
-import { getAllPosts } from '@/lib/contentful'
+import { getMDXPosts } from '@/lib/contentful'
 import { getSortedPosts } from '@/lib/utils'
 
 async function fetchData() {
-  const allPosts = await getAllPosts()
+  const allPosts = await getMDXPosts()
   const sortedPosts = getSortedPosts(allPosts)
   return { sortedPosts }
 }

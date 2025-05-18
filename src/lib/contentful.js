@@ -1,4 +1,7 @@
 import 'server-only'
+import fs from 'fs'
+import path from 'path'
+import matter from 'gray-matter'
 
 import { cache } from 'react'
 
@@ -123,4 +126,31 @@ export const getPage = cache(async (slug) => {
 export const getAllLogbook = cache(async () => {
   // Return empty array for now, can be populated with static data if needed
   return []
+})
+
+
+export const getMDXPosts = cache(async () => {
+  const postsDirectory = path.join(process.cwd(), 'src/content/writing')
+  const files = fs.readdirSync(postsDirectory)
+  
+  const posts = files
+    .filter((file) => file.endsWith('.mdx'))
+    .map((file) => {
+      const filePath = path.join(postsDirectory, file)
+      const fileContents = fs.readFileSync(filePath, 'utf8')
+      const { data } = matter(fileContents)
+      
+      return {
+        slug: file.replace(/\.mdx$/, ''),
+        title: data.title,
+        date: data.date,
+        description: data.description,
+        sys: {
+          firstPublishedAt: data.date
+        }
+      }
+    })
+    .sort((a, b) => new Date(b.date) - new Date(a.date))
+
+  return posts
 })

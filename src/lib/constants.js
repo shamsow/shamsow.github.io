@@ -59,16 +59,16 @@ export const LINKS = [
     label: 'Journey',
     icon: <NavigationIcon size={16} />
   },
-  {
-    href: '/projects',
-    label: 'Projects',
-    icon: <SparklesIcon size={16} />
-  },
-  {
-    href: '/writing',
-    label: 'Writing',
-    icon: <PencilLineIcon size={16} />
-  },
+  // {
+  //   href: '/projects',
+  //   label: 'Projects',
+  //   icon: <SparklesIcon size={16} />
+  // },
+  // {
+  //   href: '/writing',
+  //   label: 'Writing',
+  //   icon: <PencilLineIcon size={16} />
+  // },
   // {
   //   href: '/stack',
   //   label: 'Stack',
