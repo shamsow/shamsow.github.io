@@ -59,7 +59,7 @@ jobs:
       - name: Build with Next.js
         run: bun run build
         env:
-          NEXT_PUBLIC_BASE_PATH: ${{ steps.setup_pages.outputs.base_path }}
+          NEXT_PUBLIC_BASE_PATH: ''
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
