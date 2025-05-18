@@ -40,7 +40,7 @@ export const NavigationLink = memo(({ href, label, icon, shortcutNumber }) => {
   return (
     <Link
       key={href}
-      href={withBasePath(href)}
+      href={href}
       className={cn(
         'group flex items-center justify-between rounded-lg p-2',
         isActive ? 'bg-black text-white' : 'hover:bg-gray-200'
