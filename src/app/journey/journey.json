@@ -1,0 +1,157 @@
+[
+	{
+		"year": 2025,
+		"logs": [
+			{
+				"title": "Attended CHI 2025",
+				"date": "2025",
+				"description": "Attended CHI 2025 in Yokohama, Japan as part of the workshop on Tools for Thought! It was my first time at a conference and I got to meet a lot of interesting people.",
+				"link": null
+			}
+		]
+	},
+	{
+		"year": 2025,
+		"logs": [
+			{
+				"title": "Graduated from KAIST",
+				"date": "2025",
+				"description": "Graduated with Honors from KAIST with a Bachelor's degree in Computer Science and a double major in Business & Technology Management!",
+				"link": null
+			}
+		]
+	},
+  {
+    "year": 2024,
+    "logs": [
+      {
+        "title": "Research Internship at KIXLAB",
+        "date": "2024",
+        "description": "As a personal challenge, I applied to and got accepted into the highly competitive research internship program at KIXLAB led by Professor Juho Kim. I'm researching RAG based LLM systems, primarily for the conversational search domain.",
+        "link": {
+          "url": "https://www.kixlab.org/",
+          "text": "Research Internship at KIXLAB"
+        }
+      },
+      {
+        "title": "Python Developer Internship at SMILE Lab",
+        "date": "2024",
+        "description": "I was hired as an intern at KAIST's SMILE Lab, tasked with the responsibility of developing and deploying a GUI and monitoring system for their localization hardware.",
+        "link": {
+          "url": "https://sites.google.com/view/smilelab/home",
+          "text": "Python Developer Internship at SMILE Lab"
+        }
+      }
+    ]
+  },
+  {
+    "year": 2023,
+    "logs": [
+      {
+        "title": "KAIST ISSS Student Assistant",
+        "date": "2023",
+        "description": "Worked part-time at the KAIST ISSS (International Student Scholar Services) office. Responsibilities included greeting students, and helping with day-to-day office tasks.",
+        "link": null
+      },
+      {
+        "title": "EFL Course TA",
+        "date": "2023",
+        "description": "Took on work as a course TA for EFL classes at KAIST! As a language learner myself, it was great to be able to assist Korean students in their efforts to learn English.",
+        "link": null
+      },
+      {
+        "title": "Python Developer Internship at Gudo Investment Advisory",
+        "date": "2023",
+        "description": "Returned to Gudo Investment Advisory as Software Developer Intern. This time, I was fortunate to be given the opportunity to work closely with the other engineers on a large system migration project. This internship taught me a lot about what it's like to be a software engineer. From requirement engineering, regular meetings with product managers, frequent code reviews and the occasional overtime, I grew a lot as a software developer!",
+        "link": null
+      }
+    ]
+  },
+  {
+    "year": 2022,
+    "logs": [
+      {
+        "title": "Python Developer Internship at Gudo Investment Advisory",
+        "date": "2022",
+        "description": "Landed my first ever internship at Gudo Investment Advisory headquartered in Seoul, Korea. I was part of a lean team which creates and maintains internal tools used by the company's analysts to manage investment funds. I was working with various technologies to aid in my responsibilities, which include data science as well as web development.",
+        "link": null
+      },
+      {
+        "title": "Became the Web Division leader of KISA",
+        "date": "2022",
+        "description": "After careful consideration, I was chosen to be the web division leader of KISA! My responsibilities include coordinating with the internal board of KISA (president, secretary and other division heads) and organizing, planning and executing development of new apps for the website.",
+        "link": {
+          "url": "https://kisa.kaist.ac.kr/",
+          "text": "Became the Web Division leader of KISA"
+        }
+      }
+    ]
+  },
+  {
+    "year": 2021,
+    "logs": [
+      {
+        "title": "Joined KAIST International Students Association (KISA)",
+        "date": "2021",
+        "description": "KISA is a student led organization and represents the international community in KAIST. I joined as a member of the Web Division of KISA, tasked with development and maintenance of their website which is based on a Django backend. During my time here I've met some amazing people and also had the privilege of giving back to my community.",
+        "link": {
+          "url": "https://kisa.kaist.ac.kr/",
+          "text": "Joined KAIST International Students Association (KISA)"
+        }
+      }
+    ]
+  },
+  {
+    "year": 2020,
+    "logs": [
+      {
+        "title": "Started University at Korea Advanced Institute of Science and Technology!",
+        "date": "2020",
+        "description": "Began my undergrad journey at KAIST in Fall '20. Onto the next chapter of my life!",
+        "link": {
+          "url": "https://kaist.ac.kr/en/",
+          "text": "Started University at Korea Advanced Institute of Science and Technology!"
+        }
+      }
+    ]
+  },
+  {
+    "year": 2019,
+    "logs": [
+      {
+        "title": "NC Tech Club",
+        "date": "2019",
+        "description": "Participated in a competitive coding club. Made some valuable connections, and strengthened my coding foundations.",
+        "link": null
+      },
+      {
+        "title": "Finished A Levels!",
+        "date": "2019",
+        "description": "After four pain staking years of hard work, finally finished O and A Levels and graduated high school with stellar grades!",
+        "link": null
+      }
+    ]
+  },
+  {
+    "year": 2018,
+    "logs": [
+      {
+        "title": "Edexcel High Achievers Award!",
+        "date": "2018",
+        "description": "Got the Edexcel High Achievers Award for my performance in O Levels.",
+        "link": null
+      }
+    ]
+  },
+  {
+    "year": 2017,
+    "logs": [
+      {
+        "title": "Finished O Levels!",
+        "date": "2017",
+        "description": "Completed O levels.",
+        "link": null
+      }
+    ]
+  }
+]

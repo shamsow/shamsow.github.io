@@ -6,27 +6,10 @@ import { JourneyCard } from '@/components/journey-card'
 import { PageTitle } from '@/components/page-title'
 import { ScreenLoadingSpinner } from '@/components/screen-loading-spinner'
 import { ScrollArea } from '@/components/scroll-area'
-
-// Static journey data
-const staticLogbook = [
-  {
-    year: 2024,
-    logs: [
-      {
-        title: 'Started Personal Website',
-        date: '2024-03-20',
-        description: 'Built a personal website using Next.js and hosted it on GitHub Pages.',
-        link: {
-          url: 'https://github.com/your-username/your-repo',
-          text: 'View on GitHub'
-        }
-      }
-    ]
-  }
-]
+import journeyData from './journey.json'
 
 async function fetchData() {
-  return { allLogbook: staticLogbook }
+  return { allLogbook: journeyData }
 }
 
 export default async function Journey() {

@@ -1,14 +1,11 @@
 import {
-  ArmchairIcon,
-  BookmarkIcon,
   GithubIcon,
-  InstagramIcon,
+  // InstagramIcon,
   LinkedinIcon,
   NavigationIcon,
-  PencilLineIcon,
+  // PencilLineIcon,
   SparklesIcon,
-  Wand2Icon,
-  YoutubeIcon
+  GraduationCapIcon
 } from 'lucide-react'
 
 export const PROFILES = {
@@ -22,11 +19,16 @@ export const PROFILES = {
     url: 'https://www.linkedin.com/in/sadat-shams-chowdhury',
     icon: <LinkedinIcon size={16} />
   },
-  instagram: {
-    title: 'Instagram',
-    url: 'https://www.instagram.com/shams.ow',
-    icon: <InstagramIcon size={16} />
-  },
+  scholar: {
+    title: 'Google Scholar',
+    url: 'https://scholar.google.com/citations?hl=en&user=lCE3ecYAAAAJ',
+    icon: <GraduationCapIcon size={16} />
+  }
+  // instagram: {
+  //   title: 'Instagram',
+  //   url: 'https://www.instagram.com/shams.ow',
+  //   icon: <InstagramIcon size={16} />
+  // },
 
 }
 

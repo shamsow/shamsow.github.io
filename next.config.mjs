@@ -1,4 +1,4 @@
-import { next } from '@million/lint'
+// import { next } from '@million/lint'
 import createMDX from '@next/mdx'
 
 const withMDX = createMDX({
@@ -34,4 +34,4 @@ const nextConfig = {
   pageExtensions: ['js', 'jsx', 'mdx', 'ts', 'tsx']
 }
 
-export default next({ rsc: true })(withMDX(nextConfig))
+export default withMDX(nextConfig)

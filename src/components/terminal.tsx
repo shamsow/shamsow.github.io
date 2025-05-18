@@ -10,18 +10,13 @@ interface TerminalProps {
 
 export function Terminal({ 
   className, 
-  lines = [
-    'stats sadat.current',
-    ' location: Seoul, South Korea',
-    ' hobbies: working out, travelling, reading books',
-    ' occupation: software engineer at [TODO]'
-  ] 
+  lines = []
 }: TerminalProps) {
   const [currentLine, setCurrentLine] = useState(0)
   const [currentChar, setCurrentChar] = useState(0)
   const [displayedText, setDisplayedText] = useState('')
-  const typingSpeed = 50
-  const lineDelay = 100
+  const typingSpeed = 20
+  const lineDelay = 80
 
   useEffect(() => {
     if (currentLine >= lines.length) return
@@ -44,7 +39,7 @@ export function Terminal({
     <div className={cn('w-full max-w-3xl mx-auto', className)}>
       <div className="bg-[rgba(38,38,38,0.8)] rounded-lg shadow-lg overflow-hidden backdrop-blur-sm">
         {/* Terminal Header */}
-        <div className="bg-gradient-to-b from-gray-200 to-gray-300 px-4 py-2 flex items-center">
+        <div className="bg-gray-200 px-4 py-2 flex items-center">
           <div className="flex gap-2">
             <div className="w-3 h-3 rounded-full bg-[#e25544] border border-[#d84b3a]" />
             <div className="w-3 h-3 rounded-full bg-[#f5b640] border border-[#e0a12b]" />

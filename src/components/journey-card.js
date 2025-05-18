@@ -1,5 +1,6 @@
 import dynamic from 'next/dynamic'
 import { memo } from 'react'
+import { withBasePath } from '@/lib/utils'
 
 const MarkdownRenderer = dynamic(() => import('@/components/markdown-renderer').then((mod) => mod.MarkdownRenderer))
 
@@ -20,7 +21,7 @@ export const JourneyCard = memo(({ title, description, image, index }) => {
       {image?.url && (
         <div className="mt-2.5 overflow-hidden rounded-xl bg-white">
           <img
-            src={image.url}
+            src={withBasePath(image.url)}
             alt={image.title || image.description}
             width={image.width}
             height={image.height}
