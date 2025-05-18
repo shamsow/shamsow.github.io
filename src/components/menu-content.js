@@ -2,13 +2,14 @@ import Link from 'next/link'
 
 import { NavigationLink } from '@/components/navigation-link'
 import { LINKS, PROFILES } from '@/lib/constants'
+import { withBasePath } from '@/lib/utils'
 
 export const MenuContent = () => (
   <div className="flex w-full flex-col text-sm">
     <div className="flex flex-col gap-4">
       <Link href="/" className="link-card inline-flex items-center gap-2 p-2">
         <img
-          src="/assets/me.avif"
+          src={withBasePath('/assets/me.avif')}
           alt="Sadat Chowdhury"
           width={40}
           height={40}
