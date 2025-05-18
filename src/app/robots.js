@@ -6,7 +6,6 @@ export default function robots() {
       userAgent: '*',
       allow: '/'
     },
-    sitemap: 'https://shamsow.github.io/sitemap.xml',
     host: 'https://shamsow.github.io'
   }
 }

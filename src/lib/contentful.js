@@ -7,54 +7,54 @@ import { isDevelopment } from '@/lib/utils'
 // Static content data
 const staticContent = {
   posts: [
-    {
-      title: "Welcome to My Blog",
-      slug: "welcome",
-      date: "2024-03-20",
-      sys: {
-        firstPublishedAt: "2024-03-20T00:00:00.000Z",
-        publishedAt: "2024-03-20T00:00:00.000Z"
-      },
-      seo: {
-        title: "Welcome to My Blog",
-        description: "Welcome to my personal blog where I share my thoughts and experiences.",
-        ogImageTitle: "Welcome",
-        ogImageSubtitle: "My Personal Blog",
-        keywords: ["blog", "welcome", "introduction"]
-      },
-      content: {
-        json: {
-          nodeType: "document",
-          data: {},
-          content: [
-            {
-              nodeType: "paragraph",
-              data: {},
-              content: [
-                {
-                  nodeType: "text",
-                  value: "Welcome to my blog! This is a static version of my content.",
-                  marks: [],
-                  data: {}
-                }
-              ]
-            }
-          ]
-        }
-      }
-    }
+    // {
+    //   title: "Welcome to My Blog",
+    //   slug: "welcome",
+    //   date: "2024-03-20",
+    //   sys: {
+    //     firstPublishedAt: "2024-03-20T00:00:00.000Z",
+    //     publishedAt: "2024-03-20T00:00:00.000Z"
+    //   },
+    //   seo: {
+    //     title: "Welcome to My Blog",
+    //     description: "Welcome to my personal blog where I share my thoughts and experiences.",
+    //     ogImageTitle: "Welcome",
+    //     ogImageSubtitle: "My Personal Blog",
+    //     keywords: ["blog", "welcome", "introduction"]
+    //   },
+    //   content: {
+    //     json: {
+    //       nodeType: "document",
+    //       data: {},
+    //       content: [
+    //         {
+    //           nodeType: "paragraph",
+    //           data: {},
+    //           content: [
+    //             {
+    //               nodeType: "text",
+    //               value: "Welcome to my blog! This is a static version of my content.",
+    //               marks: [],
+    //               data: {}
+    //             }
+    //           ]
+    //         }
+    //       ]
+    //     }
+    //   }
+    // }
   ],
   pages: [
-    {
-      slug: "about",
-      seo: {
-        title: "About Me",
-        description: "Learn more about me and my journey.",
-        ogImageTitle: "About",
-        ogImageSubtitle: "My Story",
-        keywords: ["about", "bio", "profile"]
-      }
-    }
+    // {
+    //   slug: "about",
+    //   seo: {
+    //     title: "About Me",
+    //     description: "Learn more about me and my journey.",
+    //     ogImageTitle: "About",
+    //     ogImageSubtitle: "My Story",
+    //     keywords: ["about", "bio", "profile"]
+    //   }
+    // }
   ]
 }
 
