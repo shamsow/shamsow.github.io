@@ -37,7 +37,7 @@ export const dynamic = 'force-static'
 export async function GET() {
   const sortedPosts = getSortedPosts(staticPosts)
   const date = new Date()
-  const siteURL = process.env.NEXT_PUBLIC_BASE_PATH ? `https://your-username.github.io${process.env.NEXT_PUBLIC_BASE_PATH}` : 'http://localhost:3000'
+  const siteURL = process.env.NEXT_PUBLIC_BASE_PATH ? 'https://shamsow.github.io' : 'http://localhost:3000'
   const author = {
     name: 'Sadat Chowdhury',
     link: siteURL

@@ -28,7 +28,7 @@ export default async function Home() {
         <div className="content">
           <PageTitle title="Home" className="lg:hidden" />
           <p>Hi! I'm Sadat 👋</p>
-          <p>I'm a software engineer and HCI researcher based in Seoul, South Korea.</p>
+          {/* <p>I'm a software engineer and HCI researcher based in Seoul, South Korea.</p> */}
           <Terminal />
           
         </div>

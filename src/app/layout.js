@@ -32,7 +32,7 @@ export default function RootLayout({ children }) {
 }
 
 export const metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_PATH ? `https://your-username.github.io${process.env.NEXT_PUBLIC_BASE_PATH}` : 'http://localhost:3000'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_PATH ? 'https://shamsow.github.io' : 'http://localhost:3000'),
   robots: {
     index: true,
     follow: true
@@ -51,7 +51,7 @@ export const metadata = {
     description: sharedMetadata.description,
     alt: sharedMetadata.title,
     type: 'website',
-    url: process.env.NEXT_PUBLIC_BASE_PATH ? `https://your-username.github.io${process.env.NEXT_PUBLIC_BASE_PATH}` : 'http://localhost:3000',
+    url: process.env.NEXT_PUBLIC_BASE_PATH ? 'https://shamsow.github.io' : 'http://localhost:3000',
     siteName: sharedMetadata.title,
     locale: 'en_US'
   },
