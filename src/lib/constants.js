@@ -5,15 +5,12 @@ import {
   NavigationIcon,
   // PencilLineIcon,
   SparklesIcon,
-  GraduationCapIcon
+  GraduationCapIcon,
+  MailIcon
 } from 'lucide-react'
 
 export const PROFILES = {
-  github: {
-    title: 'GitHub',
-    url: 'https://github.com/shamsow',
-    icon: <GithubIcon size={16} />
-  },
+
   linkedin: {
     title: 'LinkedIn',
     url: 'https://www.linkedin.com/in/sadat-shams-chowdhury',
@@ -23,6 +20,17 @@ export const PROFILES = {
     title: 'Google Scholar',
     url: 'https://scholar.google.com/citations?hl=en&user=lCE3ecYAAAAJ',
     icon: <GraduationCapIcon size={16} />
+  },
+  github: {
+    title: 'GitHub',
+    url: 'https://github.com/shamsow',
+    icon: <GithubIcon size={16} />
+  },
+  email: {
+    title: 'Email',
+    url: 'mailto:sadatshams@gmail.com',
+    icon: <MailIcon size={16} />
+
   }
   // instagram: {
   //   title: 'Instagram',

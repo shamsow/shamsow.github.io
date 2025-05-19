@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { cn } from '@/lib/utils'
+import { TerminalIcon } from 'lucide-react'
 
 interface TerminalProps {
   className?: string
@@ -37,16 +38,16 @@ export function Terminal({
 
   return (
     <div className={cn('w-full max-w-3xl mx-auto', className)}>
-      <div className="bg-[rgba(38,38,38,0.8)] rounded-lg shadow-lg overflow-hidden backdrop-blur-sm">
+      <div className="bg-slate-800 rounded-lg shadow-lg overflow-hidden backdrop-blur-sm">
         {/* Terminal Header */}
-        <div className="bg-gray-200 px-4 py-2 flex items-center">
+        <div className="px-4 py-2 flex items-center">
           <div className="flex gap-2">
             <div className="w-3 h-3 rounded-full bg-[#e25544] border border-[#d84b3a]" />
             <div className="w-3 h-3 rounded-full bg-[#f5b640] border border-[#e0a12b]" />
             <div className="w-3 h-3 rounded-full bg-[#7cb058] border border-[#6fa44b]" />
           </div>
-          <div className="flex-1 text-center text-sm text-gray-600 -ml-14">
-            oh-my-zsh
+          <div className="flex-1 text-center text-sm text-gray-400 -ml-14">
+              oh-my-zsh
           </div>
         </div>
 

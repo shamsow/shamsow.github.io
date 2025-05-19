@@ -24,7 +24,7 @@ export default async function Home() {
   // const { items } = await fetchData()
   const words = ['a software engineer', 'an HCI researcher', 'a tech enthusiast', 'a lifelong learner']
   const terminalLines = [
-  'stats sadat.current',
+    'stats sadat.current',
     ' location: Seoul, South Korea',
     ' hobbies: weightlifting, music, travelling, reading books',
     ' currently: full stack software engineer at Autogeared'
@@ -39,13 +39,13 @@ export default async function Home() {
             <p className="text-xl md:text-3xl font-bold w-full">Hi👋 I'm Sadat, &nbsp;<SlotMachineText interval={2200} words={words} /></p>
           </div>
           <div className="mb-8">
-            <Terminal lines={terminalLines}/>
+            <Terminal lines={terminalLines} className="min-h-48"/>
           </div>
           <div className="text-md mb-8 md:text-lg text-gray-600">
             <div className="">
-              <p className="">As an <span className="font-semibold text-gray-800">HCI reasercher</span> I'm interested in complex interfaces designed for domains experts and cognition in high stakes digital environments.
+              <p className="">As an <span className="font-semibold text-gray-800">HCI reasercher</span> I'm interested in complex interfaces used by domains experts and cognition in high stakes digital environments.
               <br />
-              My research aims to support domain experts through interfaces and interactive tools that augment decision-making.
+              My research aims to support domain experts through interfaces and interactive tools that augment their decision-making.
               </p>
             </div>
             <div className="mt-4">
