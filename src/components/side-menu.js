@@ -22,11 +22,11 @@ import { cn } from '@/lib/utils'
 
 const keyCodePathnameMapping = {
   Digit1: '/',
-  Digit2: '/writing',
-  Digit3: '/journey',
-  Digit4: '/stack',
-  Digit5: '/workspace',
-  Digit6: '/bookmarks'
+  Digit2: '/journey',
+  Digit3: '/publications',
+  // Digit4: '/stack',
+  // Digit5: '/workspace',
+  // Digit6: '/bookmarks'
 }
 
 export const SideMenu = ({ children, title, bookmarks = [], isInner }) => {
