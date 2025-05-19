@@ -5,7 +5,6 @@ import { FloatingHeader } from '@/components/floating-header'
 import { ScreenLoadingSpinner } from '@/components/screen-loading-spinner'
 import { ScrollArea } from '@/components/scroll-area'
 import { Button } from '@/components/ui/button'
-import { WritingList } from '@/components/writing/writing-list'
 import { Terminal } from '@/components/terminal'
 import SlotMachineText from '@/components/slot-machine-text'
 
@@ -46,7 +45,7 @@ export default async function Home() {
             <div className="">
               <p className="">As an <span className="font-semibold text-gray-800">HCI reasercher</span> I'm interested in complex interfaces used by domains experts and cognition in high stakes digital environments.
               <br />
-              My research aims to support domain experts through interfaces and interactive tools that augment their decision-making.
+              My research goals are to support domain experts through interfaces and interactive tools that augment their decision-making.
               </p>
             </div>
             {/* Software engineer section */}

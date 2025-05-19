@@ -7,7 +7,8 @@ import {
   SparklesIcon,
   GraduationCapIcon,
   MailIcon,
-  HomeIcon
+  HomeIcon,
+  NewspaperIcon
 } from 'lucide-react'
 
 export const PROFILES = {
@@ -71,10 +72,15 @@ export const LINKS = [
     icon: <NavigationIcon size={16} />
   },
   {
-    href: '/projects',
-    label: 'Projects',
-    icon: <SparklesIcon size={16} />
-  },
+    href: '/publications',
+    label: 'Publications',
+    icon: <NewspaperIcon size={16} />
+  }
+  // {
+  //   href: '/projects',
+  //   label: 'Projects',
+  //   icon: <SparklesIcon size={16} />
+  // },
   // {
   //   href: '/writing',
   //   label: 'Writing',
