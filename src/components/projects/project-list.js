@@ -1,0 +1,93 @@
+'use client'
+
+import { domAnimation, LazyMotion, m } from 'framer-motion'
+import Link from 'next/link'
+import { useMemo } from 'react'
+
+import { cn, dateWithDayAndMonthFormatter, dateWithMonthAndYearFormatter } from '@/lib/utils'
+
+export const ProjectList = ({ items }) => {
+  // Memoize animation props
+  const animationProps = useMemo(
+    () => ({
+      initial: { opacity: 0 },
+      animate: { opacity: 1 },
+      exit: { opacity: 0 },
+      transition: { duration: 0.3 }
+    }),
+    []
+  )
+
+  // Memoize the items mapping to prevent unnecessary re-renders
+  const renderedItems = useMemo(() => {
+    return items.map((item) => {
+      const [year, itemsArr] = item
+
+      return (
+        <ul className="group/list list-none" key={year}>
+          {itemsArr.map((item, itemIndex) => {
+            const {
+              title,
+              slug,
+              date,
+              sys
+            } = item
+            const dateObj = new Date(date || (sys?.firstPublishedAt || date))
+            const dateWithDayAndMonth = dateWithDayAndMonthFormatter.format(dateObj)
+            const dateWithMonthAndYear = dateWithMonthAndYearFormatter.format(dateObj)
+
+            return (
+              <li key={slug} className="group/list-item grid grid-cols-6 p-0 group-hover/list-wrapper:text-gray-300">
+                <span
+                  className={cn(
+                    'pointer-events-none col-span-1 hidden items-center tabular-nums transition-colors duration-300 group-hover/list:text-gray-900 md:grid',
+                    itemIndex === 0 && 'border-t border-gray-200'
+                  )}
+                >
+                  {itemIndex === 0 ? year : ''}
+                </span>
+                <Link
+                  href={`/writing/${slug}`}
+                  className="col-span-6 group-hover/list-item:text-gray-900 md:col-span-5"
+                >
+                  <span className="grid grid-cols-4 items-center gap-2 border-t border-gray-200 py-4 md:grid-cols-8">
+                    <span className="col-span-1 text-left tabular-nums">
+                      <time dateTime={date} className="hidden md:block">
+                        {dateWithDayAndMonth}
+                      </time>
+                      <time dateTime={date} className="md:hidden">
+                        {dateWithMonthAndYear}
+                      </time>
+                    </span>
+                    <span className="col-span-3 line-clamp-4 md:col-span-7">{title}</span>
+                  </span>
+                </Link>
+              </li>
+            )
+          })}
+        </ul>
+      )
+    })
+  }, [animationProps, items])
+
+  return useMemo(
+    () => (
+      <LazyMotion features={domAnimation}>
+        <div className="text-sm">
+          <div className="grid grid-cols-6 py-2 font-medium text-gray-500">
+            <span className="col-span-1 hidden text-left md:grid">Year</span>
+            <span className="col-span-6 md:col-span-5">
+              <span className="grid grid-cols-4 items-center md:grid-cols-8">
+                <span className="col-span-1 text-left">Date</span>
+                <span className="col-span-3 md:col-span-7">Title</span>
+              </span>
+            </span>
+          </div>
+
+          <div className="group/list-wrapper">{renderedItems}</div>
+        </div>
+      </LazyMotion>
+    ),
+    [renderedItems]
+  )
+}

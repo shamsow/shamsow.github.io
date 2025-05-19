@@ -3,7 +3,7 @@
 import { usePathname } from 'next/navigation'
 import { useMemo } from 'react'
 
-import { WritingLink } from '@/components/writing-link'
+import { WritingLink } from '@/components/writing/writing-link'
 import { cn } from '@/lib/utils'
 
 export const WritingListLayout = ({ list, isMobile }) => {

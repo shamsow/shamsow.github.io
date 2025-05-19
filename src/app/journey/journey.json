@@ -2,17 +2,12 @@
 	{
 		"year": 2025,
 		"logs": [
-			{
+      {
 				"title": "Attended CHI 2025",
 				"date": "2025",
 				"description": "Attended CHI 2025 in Yokohama, Japan as part of the workshop on Tools for Thought! It was my first time at a conference and I got to meet a lot of interesting people.",
 				"link": null
-			}
-		]
-	},
-	{
-		"year": 2025,
-		"logs": [
+			},
 			{
 				"title": "Graduated from KAIST",
 				"date": "2025",
