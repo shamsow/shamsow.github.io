@@ -55,7 +55,7 @@ export function Terminal({
         <div className="p-4 font-mono text-sm leading-relaxed">
           {displayedText.split('\n').map((line, i) => (
             <div key={i} className="flex items-center text-white/75">
-              {i === 0 ? (
+              {(i === 0 || i == lines.length) ? (
                 <span className="flex mr-2">
                   <span className="text-[#ea7e7d]">shamsow</span>
                   <span className="text-[#e8d880]">@</span>
@@ -66,7 +66,7 @@ export function Terminal({
 								<span>
 									<span className="text-[#50cd70]">&gt;&nbsp;</span>
 								</span>}
-              {line}
+              {line ? line : <span className="animate-pulse text-white/75">▊</span>}
             </div>
           ))}
           {currentLine < lines.length && (
