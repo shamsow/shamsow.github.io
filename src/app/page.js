@@ -17,7 +17,7 @@ export default async function Home() {
     'stats sadat.current',
     ' location: Seoul, South Korea',
     ' hobbies: weightlifting, music, travelling, reading books',
-    ' currently: full stack software engineer at Autogeared'
+    ' currently: full stack AI Engineer at Gudo Investment Advisory'
   ] 
 
   const pipelineSteps = [
