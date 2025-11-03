@@ -24,7 +24,7 @@ const keyCodePathnameMapping = {
   Digit1: '/',
   Digit2: '/journey',
   Digit3: '/publications',
-  // Digit4: '/stack',
+  Digit4: '/travels',
   // Digit5: '/workspace',
   // Digit6: '/bookmarks'
 }
