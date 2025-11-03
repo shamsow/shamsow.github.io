@@ -8,7 +8,9 @@ import {
   GraduationCapIcon,
   MailIcon,
   HomeIcon,
-  NewspaperIcon
+  NewspaperIcon,
+  Globe2Icon,
+
 } from 'lucide-react'
 
 export const PROFILES = {
@@ -75,6 +77,11 @@ export const LINKS = [
     href: '/publications',
     label: 'Publications',
     icon: <NewspaperIcon size={16} />
+  },
+  {
+    href: '/travels',
+    label: 'Travels',
+    icon: <Globe2Icon size={16} />
   }
   // {
   //   href: '/projects',
