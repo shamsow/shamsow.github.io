@@ -43,7 +43,7 @@ export default async function Home() {
           <div className="text-md mb-8 md:text-lg text-gray-600">
             {/* Researcher section */}
             <div className="">
-              <p className="">As an <span className="font-semibold text-gray-800">HCI reasercher</span> I'm interested in complex interfaces used by domains experts and cognition in high stakes digital environments.
+              <p className="">As an <span className="font-semibold text-gray-800">HCI researcher</span> I'm interested in complex interfaces used by domains experts and cognition in high stakes digital environments.
               <br />
               My research goals are to support domain experts through interfaces and interactive tools that augment their decision-making.
               </p>
