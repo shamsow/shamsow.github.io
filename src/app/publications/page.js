@@ -6,7 +6,7 @@ import { PublicationCard } from '@/components/publications/publication-card'
 import publicationsData from './publications.json'
 
 export const metadata = {
-  title: 'Publications | Sadat',
+  title: 'Publications',
   description: 'Academic publications and research papers by Sadat Shams Chowdhury',
 }
 
