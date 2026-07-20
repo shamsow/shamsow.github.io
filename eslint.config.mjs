@@ -79,6 +79,15 @@ const patchedConfig = [
     }
   },
   {
+    // TypeScript files are parsed by eslint-config-next's parser; only override rules here
+    // (no languageOptions) so the automatic JSX runtime rule set matches the .js/.jsx blocks.
+    files: ['**/*.{ts,tsx}'],
+    rules: {
+      'react/react-in-jsx-scope': 'off',
+      'react/prop-types': 0
+    }
+  },
+  {
     files: ['*.mjs'],
     rules: {
       'import/no-anonymous-default-export': 'off'
@@ -86,6 +95,6 @@ const patchedConfig = [
   }
 ]
 
-const config = [...patchedConfig, { ignores: ['.next/*'] }]
+const config = [...patchedConfig, { ignores: ['.next/**', 'out/**'] }]
 
 export default config

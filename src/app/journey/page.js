@@ -6,6 +6,7 @@ import { JourneyCard } from '@/components/journey-card'
 import { PageTitle } from '@/components/page-title'
 import { ScreenLoadingSpinner } from '@/components/screen-loading-spinner'
 import { ScrollArea } from '@/components/scroll-area'
+
 import journeyData from './journey.json'
 
 async function fetchData() {

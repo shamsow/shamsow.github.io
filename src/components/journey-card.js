@@ -1,5 +1,6 @@
 import dynamic from 'next/dynamic'
 import { memo } from 'react'
+
 import { withBasePath } from '@/lib/utils'
 
 const MarkdownRenderer = dynamic(() => import('@/components/markdown-renderer').then((mod) => mod.MarkdownRenderer))
