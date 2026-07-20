@@ -6,7 +6,6 @@ import { usePathname } from 'next/navigation'
 import { memo, useMemo } from 'react'
 
 import { cn } from '@/lib/utils'
-import { withBasePath } from '@/lib/utils'
 
 export const NavigationLink = memo(({ href, label, icon, shortcutNumber }) => {
   const pathname = usePathname()

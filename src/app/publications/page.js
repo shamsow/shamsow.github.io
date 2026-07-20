@@ -1,15 +1,15 @@
 import { FloatingHeader } from '@/components/floating-header'
 import { GradientBg4 } from '@/components/gradient-bg'
 import { PageTitle } from '@/components/page-title'
-import { ScrollArea } from '@/components/scroll-area'
 import { PublicationCard } from '@/components/publications/publication-card'
+import { ScrollArea } from '@/components/scroll-area'
+
 import publicationsData from './publications.json'
 
 export const metadata = {
   title: 'Publications',
-  description: 'Academic publications and research papers by Sadat Shams Chowdhury',
+  description: 'Academic publications and research papers by Sadat Shams Chowdhury'
 }
-
 
 export default function PublicationsPage() {
   const { publications } = publicationsData
@@ -33,16 +33,16 @@ export default function PublicationsPage() {
       <div className="content-wrapper">
         <div className="content">
           <PageTitle title="Publications" />
-          <div className="max-w-4xl mx-auto">
-            {typeOrder.map(type => {
+          <div className="mx-auto max-w-4xl">
+            {typeOrder.map((type) => {
               const typePublications = groupedPublications[type]
               if (!typePublications) return null
 
               return (
                 <section key={type} className="mb-12">
-                  <h2 className="text-2xl font-bold mb-6 text-gray-900">{type}</h2>
+                  <h2 className="mb-6 text-2xl font-bold text-gray-900">{type}</h2>
                   <div className="space-y-8">
-                    {typePublications.map(pub => (
+                    {typePublications.map((pub) => (
                       <PublicationCard key={pub.doi} publication={pub} />
                     ))}
                   </div>

@@ -17,6 +17,7 @@ export default function RootLayout({ children }) {
       suppressHydrationWarning
     >
       <body suppressHydrationWarning>
+        {/* eslint-disable-next-line react/no-unknown-property */}
         <main vaul-drawer-wrapper="" className="min-h-screen bg-white">
           <div className="lg:flex">
             <SideMenu className="relative hidden lg:flex">

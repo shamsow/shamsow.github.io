@@ -1,12 +1,6 @@
-'use client';
+'use client'
 
-import { 
-  Newspaper, 
-  Github, 
-  Trophy, 
-  Link as LinkIcon,
-  FileText
-} from 'lucide-react'
+import { Newspaper, Github, Trophy, Link as LinkIcon, FileText } from 'lucide-react'
 
 interface Link {
   type: 'paper' | 'arxiv' | 'github' | 'award' | 'link'
@@ -32,15 +26,15 @@ interface PublicationCardProps {
 const getLinkIcon = (type: Link['type']) => {
   switch (type) {
     case 'paper':
-      return <Newspaper className="w-4 h-4" />
+      return <Newspaper className="h-4 w-4" />
     case 'arxiv':
-      return <FileText className="w-4 h-4" />
+      return <FileText className="h-4 w-4" />
     case 'github':
-      return <Github className="w-4 h-4" />
+      return <Github className="h-4 w-4" />
     case 'award':
-      return <Trophy className="w-4 h-4" />
+      return <Trophy className="h-4 w-4" />
     default:
-      return <LinkIcon className="w-4 h-4" />
+      return <LinkIcon className="h-4 w-4" />
   }
 }
 
@@ -61,24 +55,18 @@ const getLinkColor = (type: Link['type']) => {
 
 export const PublicationCard = ({ publication }: PublicationCardProps) => (
   <article className="border-b border-gray-200 pb-8 last:border-b-0">
-    <h2 className="text-xl font-semibold text-gray-600 mb-2">
-      {publication.title}
-    </h2>
-    
-    <div className="text-gray-600 mb-2">
+    <h2 className="mb-2 text-xl font-semibold text-gray-600">{publication.title}</h2>
+
+    <div className="mb-2 text-gray-600">
       {publication.authors.map((author, i) => (
         <span key={author}>
-          {author === 'Sadat Shams Chowdhury' ? (
-            <span className="font-bold text-indigo-800">{author}</span>
-          ) : (
-            author
-          )}
+          {author === 'Sadat Shams Chowdhury' ? <span className="font-bold text-indigo-800">{author}</span> : author}
           {i < publication.authors.length - 1 ? ', ' : ''}
         </span>
       ))}
     </div>
 
-    <div className="text-gray-600 mb-4 italic">
+    <div className="mb-4 text-gray-600 italic">
       {publication.venue} ({publication.year})
     </div>
 
@@ -89,11 +77,7 @@ export const PublicationCard = ({ publication }: PublicationCardProps) => (
           href={link.url}
           target={link.type === 'award' ? '_self' : '_blank'}
           rel="noopener noreferrer"
-          className={`
-            inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm
-            transition-colors duration-200
-            ${getLinkColor(link.type)}
-          `}
+          className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm transition-colors duration-200 ${getLinkColor(link.type)} `}
         >
           {getLinkIcon(link.type)}
           {link.label}
