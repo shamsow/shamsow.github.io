@@ -1,6 +1,7 @@
 @import 'tailwindcss';
 
 @plugin '@tailwindcss/container-queries';
+@plugin '@tailwindcss/typography';
 @plugin 'tailwindcss-animate';
 
 @theme static {
@@ -150,25 +151,6 @@
   img,
   object {
     @apply rounded-xl border;
-  }
-
-  pre {
-    @apply bg-white px-0 py-5 text-[13px];
-
-    code {
-      @apply grid text-left font-mono text-[13px] break-normal whitespace-pre;
-      counter-reset: sh-line-number;
-
-      .sh__line {
-        @apply relative min-w-max px-4;
-
-        &:before {
-          @apply mr-6 inline-block w-5 text-right text-gray-400 tabular-nums;
-          counter-increment: sh-line-number 1;
-          content: counter(sh-line-number);
-        }
-      }
-    }
   }
 
   lite-youtube {

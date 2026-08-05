@@ -1,0 +1,81 @@
+---
+title: Introducing my dev blog
+description: A home for notes on software engineering, AI, research, and the systems I build.
+publishedAt: 2026-08-05
+tags:
+  - Meta
+draft: false
+---
+
+I'm starting this development blog as a place to document what I learn while building software, working with AI systems,
+and exploring human-computer interaction.
+
+<Callout type="note" title="What to expect">
+  Practical engineering notes, explanations of interesting problems, and reflections on tools and research.
+</Callout>
+
+## Why write here?
+
+Writing is a useful forcing function. It exposes gaps in an explanation, preserves decisions that would otherwise be
+forgotten, and makes lessons easier to share.
+
+The blog itself is deliberately simple: articles are local MDX files, versioned alongside the site, and rendered as
+static pages. That keeps the publishing workflow close to the work it describes.
+
+## Under the hood
+
+MDX lets an article use Markdown for ordinary prose while still supporting a small set of reusable React components when
+a diagram, callout, or interactive example communicates an idea more clearly.
+
+```js
+export function write(idea) {
+  return refine(idea).then(publish)
+}
+```
+
+Here are a few more examples to exercise the syntax theme while the blog is taking shape.
+
+```ts
+type PostStatus = 'draft' | 'published'
+
+interface Post {
+  title: string
+  tags: string[]
+  status: PostStatus
+}
+
+export async function publish(post: Post): Promise<void> {
+  // Drafts should never reach the public feed.
+  if (post.status === 'draft') return
+
+  await save({ ...post, publishedAt: new Date() })
+}
+```
+
+```jsx
+export function PostLink({ post }) {
+  return (
+    <a href={`/writing/${post.slug}`} aria-label={`Read ${post.title}`}>
+      <strong>{post.title}</strong>
+      <span>{post.readingTime} min read</span>
+    </a>
+  )
+}
+```
+
+```json
+{
+  "title": "Introducing my dev blog",
+  "draft": false,
+  "tags": ["MDX", "Next.js"],
+  "readingTime": 3
+}
+```
+
+```bash
+bun run dev
+bun run build
+git status --short
+```
+
+More soon.

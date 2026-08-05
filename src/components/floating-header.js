@@ -1,6 +1,8 @@
 'use client'
 
+import { ArrowLeftIcon } from 'lucide-react'
 import dynamic from 'next/dynamic'
+import Link from 'next/link'
 import { memo, useEffect, useMemo, useState } from 'react'
 import Balancer from 'react-wrap-balancer'
 
@@ -8,7 +10,7 @@ import { MOBILE_SCROLL_THRESHOLD, SCROLL_AREA_ID } from '@/lib/constants'
 
 const MobileDrawer = dynamic(() => import('@/components/mobile-drawer').then((mod) => mod.MobileDrawer))
 
-export const FloatingHeader = memo(({ scrollTitle, title }) => {
+export const FloatingHeader = memo(({ scrollTitle, title, goBackLink }) => {
   const [transformValues, setTransformValues] = useState({ translateY: 0, opacity: scrollTitle ? 0 : 1 })
 
   const memoizedMobileDrawer = useMemo(() => <MobileDrawer />, [])
@@ -53,7 +55,18 @@ export const FloatingHeader = memo(({ scrollTitle, title }) => {
       <div className="flex size-full items-center px-3">
         <div className="flex w-full items-center justify-between gap-2">
           <div className="flex flex-1 items-center gap-1">
-            {memoizedMobileDrawer}
+            {goBackLink ? (
+              <Link
+                href={goBackLink}
+                title="Go back"
+                aria-label="Go back"
+                className="grid size-9 shrink-0 place-items-center rounded-lg hover:bg-gray-100"
+              >
+                <ArrowLeftIcon size={16} />
+              </Link>
+            ) : (
+              memoizedMobileDrawer
+            )}
             <div className="flex flex-1 items-center justify-between">
               {scrollTitle && (
                 <span

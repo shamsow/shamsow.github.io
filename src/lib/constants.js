@@ -6,7 +6,8 @@ import {
   LinkedinIcon,
   MailIcon,
   NavigationIcon,
-  NewspaperIcon
+  NewspaperIcon,
+  PencilLineIcon
 } from 'lucide-react'
 
 export const PROFILES = {
@@ -52,6 +53,11 @@ export const LINKS = [
     href: '/travels',
     label: 'Travels',
     icon: <Globe2Icon size={16} />
+  },
+  {
+    href: '/writing',
+    label: 'Writing',
+    icon: <PencilLineIcon size={16} />
   }
 ]
 
