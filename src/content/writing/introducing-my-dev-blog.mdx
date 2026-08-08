@@ -14,6 +14,83 @@ and exploring human-computer interaction.
   Practical engineering notes, explanations of interesting problems, and reflections on tools and research.
 </Callout>
 
+<Callout type="tip" title="What to expect">
+  Practical engineering notes, explanations of interesting problems, and reflections on tools and research.
+</Callout>
+
+<Callout type="warning" title="What to expect">
+  Practical engineering notes, explanations of interesting problems, and reflections on tools and research.
+</Callout>
+
+## Images
+
+<Image
+  src="/assets/me.avif"
+  alt="Portrait of Sadat Chowdhury"
+  title="A local image rendered through the blog's MDX image component."
+  className="mx-auto max-w-128"
+/>
+
+## Component previews
+
+<Diagram alt="Minimal request path" caption="A minimal architecture diagram container.">
+  <DiagramNode>Client</DiagramNode>
+  <DiagramArrow label="POST /chat" direction="both" />
+  <DiagramNode>API</DiagramNode>
+  <DiagramArrow label="route" />
+  <DiagramBranch>
+    <DiagramBranchItem label="cache hit" direction="left">
+      <DiagramNode>Cache</DiagramNode>
+    </DiagramBranchItem>
+    <DiagramBranchItem label="generate">
+      <DiagramNode>Model</DiagramNode>
+    </DiagramBranchItem>
+    <DiagramBranchItem label="tool call">
+      <DiagramNode>Search</DiagramNode>
+    </DiagramBranchItem>
+  </DiagramBranch>
+</Diagram>
+
+<Steps>
+  <Step title="Build the image">Create an immutable production image from the application source.</Step>
+  <Step title="Publish the artifact">Push the tagged image to the container registry.</Step>
+  <Step title="Roll out safely">Deploy gradually and monitor readiness, errors, and latency.</Step>
+</Steps>
+
+<FileTree>
+  <Folder name="infra" open>
+    <Folder name="terraform" open>
+      <File name="main.tf" />
+      <File name="variables.tf" />
+    </Folder>
+    <File name="docker-compose.yml" />
+  </Folder>
+</FileTree>
+
+<Details title="Why keep the component set small?">
+  A constrained vocabulary keeps articles visually consistent and makes each component easier to maintain.
+</Details>
+
+<Comparison>
+  <Option title="Serverless" label="Chosen">
+    Low operational overhead and a good fit for bursty workloads.
+  </Option>
+  <Option title="Kubernetes">More control, but unnecessary operational complexity at this scale.</Option>
+</Comparison>
+
+<KeyValue
+  items={{
+    Runtime: 'Node.js 20',
+    Region: 'ap-northeast-2',
+    Model: 'GPT-5',
+    Deployment: 'Blue/green'
+  }}
+/>
+
+<Aside title="Operational note">
+  Cold-start latency matters more here than average request latency because traffic arrives in short bursts.
+</Aside>
+
 ## Why write here?
 
 Writing is a useful forcing function. It exposes gaps in an explanation, preserves decisions that would otherwise be

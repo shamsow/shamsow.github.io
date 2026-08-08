@@ -95,6 +95,6 @@ const patchedConfig = [
   }
 ]
 
-const config = [...patchedConfig, { ignores: ['.next/**', 'out/**'] }]
+const config = [...patchedConfig, { ignores: ['.next/**', '.next-dev/**', '.million/**', 'out/**'] }]
 
 export default config

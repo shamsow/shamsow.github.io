@@ -28,7 +28,11 @@ pages, RSS, and the sitemap.
 Required frontmatter fields are `title`, `description`, and `publishedAt`. Optional fields are `updatedAt`, `tags`, and
 `draft`. Dates use the `YYYY-MM-DD` format. Invalid metadata fails the build with the relevant filename.
 
-Reusable MDX components are registered in `src/components/writing/mdx-components.js`.
+Reusable MDX components are registered in `src/features/writing/mdx/mdx-components.js`. The required
+`src/mdx-components.js` file is only a thin bridge to that feature registry.
+
+Callouts support `note`, `tip`, and `warning` types. They share a monochrome background and use icon color to
+distinguish the type.
 
 Posts can remain flat or use directories for nested collections:
 
@@ -55,6 +59,14 @@ breadcrumb label.
 - [Next.js](https://nextjs.org)
 - [Tailwind CSS](https://tailwindcss.com)
 - [shadcn/ui](https://ui.shadcn.com)
+
+## Project Structure
+
+Route files in `src/app` own Next.js routing exports, metadata, and static parameter generation. Page presentation,
+feature data, and feature-specific helpers live under `src/features/home`, `journey`, `publications`, `travels`, and
+`writing`. Shared navigation and shell components live in `src/components/layout`, reusable page elements in
+`src/components/shared`, and shadcn primitives in `src/components/ui`. Site metadata, profiles, and navigation are in
+`src/config/site.js`; `src/lib` is reserved for cross-feature utilities.
 
 ## Repo Activity
 

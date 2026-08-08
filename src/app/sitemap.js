@@ -1,6 +1,6 @@
-import { sharedMetadata } from '@/app/shared-metadata'
+import { sharedMetadata } from '@/config/site'
+import { getAllPosts } from '@/features/writing/lib/posts'
 import { getBasePath } from '@/lib/utils'
-import { getAllPosts } from '@/lib/writing'
 
 export const dynamic = 'force-static'
 

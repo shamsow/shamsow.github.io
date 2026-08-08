@@ -1,12 +1,14 @@
 import '@/globals.css'
 
+// eslint-disable-next-line import/named -- geist exposes this entry through package exports at build time
 import { GeistMono } from 'geist/font/mono'
+// eslint-disable-next-line import/named -- geist exposes this entry through package exports at build time
 import { GeistSans } from 'geist/font/sans'
 
-import { sharedMetadata } from '@/app/shared-metadata'
-import { MenuContent } from '@/components/menu-content'
-import { SideMenu } from '@/components/side-menu'
-import { TailwindIndicator } from '@/components/tailwind-indicator'
+import { MenuContent } from '@/components/layout/menu-content'
+import { SideMenu } from '@/components/layout/side-menu'
+import { TailwindIndicator } from '@/components/layout/tailwind-indicator'
+import { sharedMetadata } from '@/config/site'
 
 export default function RootLayout({ children }) {
   return (

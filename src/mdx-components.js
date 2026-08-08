@@ -1,4 +1,4 @@
-import { mdxComponents } from '@/components/writing/mdx-components'
+import { mdxComponents } from '@/features/writing/mdx/mdx-components'
 
 export function useMDXComponents() {
   return mdxComponents
