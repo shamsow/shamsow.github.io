@@ -1,0 +1,23 @@
+---
+title: Building Applications with LLMs
+description: Some lessons in building production applications that incorporate LLMs
+publishedAt: 2026-08-08
+tags:
+  - AI
+draft: true
+---
+
+I've spent the last 6 months integrating LLMs in many of the internal applications at my company, and these are the lessons I've learned. This post is not intended to be a technical guide, but more so a high-level yard stick.
+
+## Tracing
+Before adding any LLM flows to an application, tracing is, in my opinion, a non-negotiable. I'm partial to Langfuse, which is fully self-hostable.
+
+## Evals
+
+## Deterministic Blocks
+An application whose features rely on LLM output end-to-end is a nightmare to maintain and debug, coming from experience. The key in making effective applications with LLM integrations is to have clear boundaries of *determinism*.
+
+<Callout title="TODO">
+Insert generalized example of a system that needs to take NL input and produce customized outputs.
+</Callout>
+

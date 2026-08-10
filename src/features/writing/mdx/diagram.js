@@ -19,7 +19,7 @@ export function Diagram({ alt = '', caption, children, src }) {
 }
 
 export function DiagramNode({ children }) {
-  return <div className="rounded-md border bg-white px-4 py-2 text-sm font-medium text-gray-900">{children}</div>
+  return <div className="rounded-md border bg-white px-4 py-2 mx-1 text-sm font-medium text-gray-900">{children}</div>
 }
 
 function ArrowLine({ direction = 'right' }) {

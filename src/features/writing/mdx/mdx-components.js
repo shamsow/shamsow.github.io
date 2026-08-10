@@ -37,8 +37,8 @@ export const mdxComponents = {
   blockquote: (props) => (
     <blockquote className="mb-4 rounded-r-lg border-l-2 border-gray-200 px-4 font-medium text-gray-500" {...props} />
   ),
-  ul: (props) => <ul className="mb-4 flex list-disc flex-col gap-0.5 pl-6" {...props} />,
-  ol: (props) => <ol className="mb-4 flex list-decimal flex-col gap-2 pl-6" {...props} />,
+  ul: (props) => <ul className="mb-4 flex list-disc flex-col gap-1 pl-6 [&>li]:my-0" {...props} />,
+  ol: (props) => <ol className="mb-4 flex list-decimal flex-col gap-1 pl-6 [&>li]:my-0" {...props} />,
   hr: () => <hr className="my-12" />,
   table: (props) => (
     <div className="my-6 overflow-x-auto rounded-lg border">
