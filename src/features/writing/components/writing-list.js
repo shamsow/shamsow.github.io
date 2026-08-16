@@ -77,7 +77,7 @@ export function WritingList({ tree, isMobile = false }) {
         <div key={node.slug}>
           <div
             className={cn(
-              'group flex min-h-8 items-start gap-0.5 rounded-md px-1 text-sm transition-colors',
+              'group flex min-h-8 items-start gap-0.5 rounded-md px-1 text-sm',
               isActive ? 'bg-black text-white' : 'text-gray-700 hover:bg-gray-200 hover:text-gray-950'
             )}
           >
@@ -112,7 +112,7 @@ export function WritingList({ tree, isMobile = false }) {
             ) : (
               <Link
                 href={`/writing/${node.slug}`}
-                className="flex min-w-0 flex-1 items-start gap-2 py-1.5 pr-1 font-medium"
+                className="flex min-w-0 flex-1 items-start gap-2 py-1.5 pr-1 font-medium transition-none"
                 title={node.title}
               >
                 {labelContent}
