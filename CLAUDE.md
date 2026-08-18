@@ -75,6 +75,23 @@ and the registry in `src/features/writing/mdx`, and discovery/tree/RSS helpers i
 required `src/mdx-components.js` is a thin bridge to the feature registry. Nested routes, draft inheritance,
 `/writing.xml`, sitemap entries, and base-path behavior are generated at build time.
 
+#### Writing style
+
+- Write in a candid, reflective first person grounded in lived work.
+- Open with a direct observation, tension, or lesson; reach the thesis early.
+- Keep the emotional register calm, curious, pragmatic, and understated.
+- Sound confident without claiming mastery; acknowledge limits and uncertainty plainly.
+- Prefer concrete systems, decisions, and examples over abstract career language.
+- Use one clear metaphor when it sharpens the idea; carry it through rather than stacking analogies.
+- Make strong judgments when experience supports them, then explain the reasoning or tradeoff.
+- Preserve nuance; avoid hype, false dichotomies, sweeping claims, and needless contrarianism.
+- Favor plain language, contractions, short paragraphs, and varied sentence rhythm.
+- Never use em dashes (`—`). Rewrite with commas, parentheses, colons, or separate sentences.
+- Let technical detail serve the lesson; do not turn reflective posts into exhaustive tutorials.
+- Use MDX visuals only when they clarify a relationship that prose cannot express as cleanly.
+- End by returning to the central tension, lesson, or metaphor with a concise final line.
+- Preserve Sadat's natural voice; do not polish prose into marketing copy or generic AI phrasing.
+
 ### Conventions
 
 - Import alias `@/*` → `src/*` is configured in `tsconfig.json`, which also supports JavaScript. Use it rather than

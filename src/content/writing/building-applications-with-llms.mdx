@@ -10,9 +10,11 @@ draft: true
 I've spent the last 6 months integrating LLMs in many of the internal applications at my company, and these are the lessons I've learned. This post is not intended to be a technical guide, but more so a high-level yard stick.
 
 ## Tracing
-Before adding any LLM flows to an application, tracing is, in my opinion, a non-negotiable. I'm partial to Langfuse, which is fully self-hostable.
+Before adding any LLM flows to an application, tracing is, in my opinion, a non-negotiable. I'm partial to [Langfuse](https://langfuse.com/), which is fully self-hostable.
 
 ## Evals
+Evals follow naturally after tracing, and they are often the make-or-break for an LLm application. One of the biggest issues I've faced while working with LLMs is dealing with prompts. 
+Measuring prompt performance, whether to improve outputs or to prevent regressions, allows prompt updates to become more of a science than purely vibes.
 
 ## Deterministic Blocks
 An application whose features rely on LLM output end-to-end is a nightmare to maintain and debug, coming from experience. The key in making effective applications with LLM integrations is to have clear boundaries of *determinism*.
