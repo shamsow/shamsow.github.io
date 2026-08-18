@@ -47,7 +47,7 @@ export async function WritingPostView({ post }) {
       <ScrollArea className="bg-white" useScrollAreaId>
         <FloatingHeader scrollTitle={post.title} goBackLink="/writing" />
         <div className="content-wrapper">
-          <article className="content lg:max-w-[760px]">
+          <article className="content min-w-0 lg:max-w-[760px]">
             <WritingBreadcrumbs items={breadcrumbs} />
             <PageTitle
               title={post.title}
@@ -60,7 +60,7 @@ export async function WritingPostView({ post }) {
                 </div>
               }
             />
-            <div className="prose prose-gray prose-headings:font-sans prose-headings:text-gray-950 prose-h2:mt-10 prose-h2:mb-3 prose-h3:mt-8 prose-h3:mb-3 max-w-none font-sans text-[17px] text-gray-700 [&_:not(pre)>code]:inline-block [&_:not(pre)>code]:rounded-md [&_:not(pre)>code]:bg-gray-100 [&_:not(pre)>code]:px-0.5 [&_:not(pre)>code]:py-0.5 [&_:not(pre)>code]:font-mono [&_:not(pre)>code]:text-sm [&_:not(pre)>code]:text-gray-900 [&_:not(pre)>code]:before:content-['`'] [&_:not(pre)>code]:after:content-['`']">
+            <div className="prose prose-gray prose-headings:font-sans prose-headings:text-gray-950 prose-h2:mt-10 prose-h2:mb-3 prose-h3:mt-8 prose-h3:mb-3 max-w-none min-w-0 font-sans text-[17px] text-gray-700 [&_:not(pre)>code]:inline-block [&_:not(pre)>code]:rounded-md [&_:not(pre)>code]:bg-gray-100 [&_:not(pre)>code]:px-0.5 [&_:not(pre)>code]:py-0.5 [&_:not(pre)>code]:font-mono [&_:not(pre)>code]:text-sm [&_:not(pre)>code]:text-gray-900 [&_:not(pre)>code]:before:content-['`'] [&_:not(pre)>code]:after:content-['`']">
               <PostContent />
             </div>
 

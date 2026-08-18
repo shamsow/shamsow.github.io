@@ -26,7 +26,7 @@ export function WritingShell({ children }) {
       >
         <WritingList tree={tree} />
       </SideMenu>
-      <div className="lg:bg-dots flex flex-1">{children}</div>
+      <div className="lg:bg-dots flex min-w-0 flex-1">{children}</div>
     </>
   )
 }

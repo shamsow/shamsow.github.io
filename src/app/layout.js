@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
             <SideMenu className="relative hidden lg:flex">
               <MenuContent />
             </SideMenu>
-            <div className="flex flex-1">{children}</div>
+            <div className="flex min-w-0 flex-1">{children}</div>
           </div>
         </main>
         <TailwindIndicator />
