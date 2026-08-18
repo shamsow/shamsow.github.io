@@ -24,7 +24,6 @@ const variants = {
 export default function SlotMachineText({ interval = 3000, words = [] }) {
   const [[index], setIndex] = useState([0, 0])
 
-  // advance index every `interval` ms
   useEffect(() => {
     const timer = setInterval(() => {
       setIndex(([prev]) => {
@@ -36,7 +35,7 @@ export default function SlotMachineText({ interval = 3000, words = [] }) {
   }, [interval, words.length])
 
   return (
-    <span className="">
+    <span className="inline-grid">
       <AnimatePresence mode="wait" initial={false}>
         <motion.span
           key={index}
@@ -51,10 +50,7 @@ export default function SlotMachineText({ interval = 3000, words = [] }) {
             mass: 2.5,
             duration: 0.2
           }}
-          style={{
-            position: 'absolute',
-            textAlign: 'center'
-          }}
+          className="col-start-1 row-start-1 whitespace-nowrap"
         >
           {words[index]}
         </motion.span>

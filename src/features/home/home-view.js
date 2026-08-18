@@ -1,15 +1,17 @@
 import { FloatingHeader } from '@/components/layout/floating-header'
 import { ScrollArea } from '@/components/layout/scroll-area'
-import SlotMachineText from '@/features/home/components/slot-machine-text'
-import { Terminal } from '@/features/home/components/terminal'
+import { HomeWritingList } from '@/features/home/components/home-writing-list'
+import { MinimalTerminal } from '@/features/home/components/minimal-terminal'
+import { getPostSummaries } from '@/features/writing/lib/posts'
 
 export function HomeView() {
   // const { items } = await fetchData()
-  const words = ['a software engineer', 'an HCI researcher', 'a tech enthusiast', 'a lifelong learner']
+  const posts = getPostSummaries().filter((post) => post.kind !== 'collection')
   const terminalLines = [
     'stats sadat.current',
     ' location: Seoul, South Korea',
     ' hobbies: weightlifting, music, travelling, reading books',
+    ' stack: backend / frontend / AI / cloud Ops ',
     ' currently: full stack AI Engineer at Gudo Investment Advisory'
   ]
 
@@ -19,36 +21,13 @@ export function HomeView() {
       <div className="content-wrapper">
         <div className="content">
           <div className="mb-8">
-            <p className="w-full text-xl font-bold md:text-3xl">
-              Hi👋 I'm Sadat, &nbsp;
-              <SlotMachineText interval={2200} words={words} />
-            </p>
+            <p className="w-full text-xl font-bold md:text-3xl">Hi 👋 I'm Sadat.</p>
           </div>
           <div className="mb-8">
-            <Terminal lines={terminalLines} className="min-h-48" />
+            <MinimalTerminal lines={terminalLines} />
           </div>
 
-          <div className="text-md mb-8 text-gray-600 md:text-lg">
-            {/* Researcher section */}
-            <div className="">
-              <p className="">
-                As an <span className="font-semibold text-gray-800">HCI researcher</span> I'm interested in complex
-                interfaces used by domains experts and cognition in high stakes digital environments.
-                <br />
-                My research goals are to support domain experts through interfaces and interactive tools that augment
-                their decision-making.
-              </p>
-            </div>
-            {/* Software engineer section */}
-            <div className="mt-4">
-              <p className="">
-                As a <span className="font-semibold text-gray-800">sofware engineer</span> I design, build and deploy
-                data-critical web applications with a focus on backend architecture and DevOps.
-                <br />I have a strong interest in building scalable and maintainable systems, and I enjoy working with
-                modern technologies to create efficient solutions.
-              </p>
-            </div>
-          </div>
+          <HomeWritingList posts={posts} />
         </div>
       </div>
     </ScrollArea>

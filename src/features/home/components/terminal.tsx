@@ -5,15 +5,60 @@ import { cn } from '@/lib/utils'
 
 interface TerminalProps {
   className?: string
+  typingSpeed?: number
   lines?: string[]
+  lineDelay?: number
 }
 
-export function Terminal({ className, lines = [] }: TerminalProps) {
+function CommandLine({ line }: { line: string }) {
+  const separatorIndex = line.indexOf(' ')
+  const command = separatorIndex === -1 ? line : line.slice(0, separatorIndex)
+  const argument = separatorIndex === -1 ? '' : line.slice(separatorIndex)
+
+  return (
+    <span className="min-w-0 break-words whitespace-pre-wrap">
+      <span className="text-[#e8d880]">{command}</span>
+      <span className="text-[#7ecdcb]">{argument}</span>
+    </span>
+  )
+}
+
+function OutputLine({ line }: { line: string }) {
+  const separatorIndex = line.indexOf(':')
+
+  if (separatorIndex === -1) {
+    return <span className="min-w-0 break-words whitespace-pre-wrap">{line}</span>
+  }
+
+  const key = line.slice(0, separatorIndex)
+  const value = line.slice(separatorIndex + 1)
+
+  return (
+    <span className="min-w-0 break-words whitespace-pre-wrap">
+      <span className="text-[#7ecdcb]">{key}</span>
+      <span className="text-white/40">:</span>
+      {value.split(/(·)/).map((part, index) =>
+        part === '·' ? (
+          <span key={index} className="text-white/30">
+            {part}
+          </span>
+        ) : (
+          <span key={index}>{part}</span>
+        )
+      )}
+    </span>
+  )
+}
+
+export function Terminal({ className, typingSpeed = 8, lineDelay = 50, lines = [] }: TerminalProps) {
   const [currentLine, setCurrentLine] = useState(0)
   const [currentChar, setCurrentChar] = useState(0)
-  const [displayedText, setDisplayedText] = useState('')
-  const typingSpeed = 20
-  const lineDelay = 80
+  const contentKey = lines.join('\n')
+
+  useEffect(() => {
+    setCurrentLine(0)
+    setCurrentChar(0)
+  }, [contentKey])
 
   useEffect(() => {
     if (currentLine >= lines.length) return
@@ -21,10 +66,8 @@ export function Terminal({ className, lines = [] }: TerminalProps) {
     const timer = setTimeout(
       () => {
         if (currentChar < lines[currentLine].length) {
-          setDisplayedText((prev) => prev + lines[currentLine][currentChar])
           setCurrentChar((prev) => prev + 1)
         } else {
-          setDisplayedText((prev) => prev + '\n')
           setCurrentLine((prev) => prev + 1)
           setCurrentChar(0)
         }
@@ -33,7 +76,12 @@ export function Terminal({ className, lines = [] }: TerminalProps) {
     )
 
     return () => clearTimeout(timer)
-  }, [currentLine, currentChar, lines])
+  }, [contentKey, currentLine, currentChar, lineDelay, lines, typingSpeed])
+
+  const displayedLines = [
+    ...lines.slice(0, currentLine),
+    currentLine < lines.length ? lines[currentLine].slice(0, currentChar) : ''
+  ]
 
   return (
     <div className={cn('mx-auto w-full max-w-3xl', className)}>
@@ -50,8 +98,8 @@ export function Terminal({ className, lines = [] }: TerminalProps) {
 
         {/* Terminal Content */}
         <div className="p-4 font-mono text-sm leading-relaxed">
-          {displayedText.split('\n').map((line, i) => (
-            <div key={i} className="flex items-center text-white/75">
+          {displayedLines.map((line, i) => (
+            <div key={i} className="flex items-start text-white/75">
               {i === 0 || i == lines.length ? (
                 <span className="mr-2 flex">
                   <span className="text-[#ea7e7d]">shamsow</span>
@@ -64,10 +112,17 @@ export function Terminal({ className, lines = [] }: TerminalProps) {
                   <span className="text-[#50cd70]">&gt;&nbsp;</span>
                 </span>
               )}
-              {line ? line : <span className="animate-pulse text-white/75">▊</span>}
+              {line ? (
+                i === 0 ? (
+                  <CommandLine line={line} />
+                ) : (
+                  <OutputLine line={line} />
+                )
+              ) : (
+                <span className="animate-pulse text-white/75">▊</span>
+              )}
             </div>
           ))}
-          {currentLine < lines.length && <span className="animate-pulse text-white/75">▊</span>}
         </div>
       </div>
     </div>
